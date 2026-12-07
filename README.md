@@ -40,4 +40,4 @@ See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
 
 ## Connect With Me
 - **GitHub:** [https://github.com/PranjalPunj](https://github.com/PranjalPunj)
-- **LinkedIn:** [](https://www.linkedin.com/in/pranjal-punj-990389374/)
+- **LinkedIn:** [https://www.linkedin.com/in/pranjal-punj-990389374/](https://www.linkedin.com/in/pranjal-punj-990389374/)
